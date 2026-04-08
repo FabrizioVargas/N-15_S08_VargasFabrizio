@@ -33,6 +33,17 @@ En la vista de prestamos:
 4. Se pueden modificar los datos.
 5. Al confirmar, el controlador actualiza el registro y la tabla se recarga.
 
+## Como funciona Editar Usuario
+En la vista de usuarios:
+1. Seleccionar una fila de la tabla.
+2. Presionar el boton Editar.
+3. Se muestran tres JOptionPane con los valores actuales:
+	- Nombre
+	- Correo
+	- Telefono
+4. Se pueden modificar los datos.
+5. Al confirmar, el controlador actualiza el registro y la tabla se recarga.
+
 ## Validaciones implementadas
 - No se permite crear registros con campos vacios.
 - No se permite editar con campos vacios.
@@ -42,8 +53,11 @@ En la vista de prestamos:
 ## Opcional: busqueda o persistencia
 Actualmente los datos se mantienen en memoria mientras la aplicacion esta abierta.
 
-Posibles mejoras opcionales:
-- Persistencia a archivo CSV/JSON o base de datos.
+Uso de busqueda implementada:
+- Ir al modulo Libros.
+- Escribir texto en el campo Buscar.
+- Elegir criterio Titulo o Autor.
+- La tabla se filtra en tiempo real.
 
 ## Estructura principal
 - App: src/main/java/vallegrande/edu/pe/App.java
@@ -55,9 +69,3 @@ Posibles mejoras opcionales:
 Requisitos:
 - Java 17+
 - Maven
-
-Comandos:
-```bash
-mvn clean package
-mvn exec:java -Dexec.mainClass="vallegrande.edu.pe.App"
-```
